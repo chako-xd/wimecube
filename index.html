@@ -1,0 +1,1889 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <title>WimeCube — Онлайн магазин! ─ </title>
+
+    <meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta name="description" content="" />
+<meta name="keywords" content="WimeCube, WC, майнкрафт, сервер, гриф, minecraft, игра, видеоигра, крафт, автодонат, онлайн-магазин, вайм донат,  донат, нексусгриф донат, ваймкуб, wimecube minecraft, ip адреса, мониторинг, сервера майнкрафт, крутой сервер" />
+
+<meta name="author" content="Qexy">
+
+<base href="">
+
+<link rel="stylesheet" href="Templates/Orange/css/pipui.min.css@23.css" />
+<link rel="stylesheet" href="Templates/Orange/css/pipui-responsive.min.css@23.css" />
+<link rel="stylesheet" href="Templates/Orange/css/pipui.theme.css@23.css" />
+<link rel="stylesheet" href="Templates/Orange/css/pipui.theme-responsive.css@23.css" />
+
+<script>
+	app = {
+		token: 'Z9a0F7KieHPyLaG1EKtrjVyEiHSIFPxBrH49rFr/asBWoV9RqqPVAhDdb2gDzUd1hjcOt+CH5zaPxu7eZEDYBDwkEusu5khf4QIHvXGSusM=',
+		site_url: '/',
+		unixtime: 1670243572,
+		diff: (Date.now() / 1000).toFixed()-1670243572
+	};
+</script>
+
+<!-- JQuery -->
+<script src="Templates/Orange/js/jquery.min.js"></script>
+
+<!-- JQuery Easing -->
+<script src="Templates/Orange/js/jquery.easing.min.js"></script>
+
+<script src="Templates/Orange/js/clipboard.min.js"></script>
+
+<script src="Templates/Orange/js/all.min.js"></script>
+
+<link href="Templates/Orange/css/Acrom.css" rel="stylesheet">
+
+<link href="Templates/Orange/css/all.min.css" rel="stylesheet">
+
+<!-- PipUI -->
+<script src="Templates/Orange/js/pipui.min.js@7"></script>
+<script src="Templates/Orange/js/pipui.theme.js@5"></script>
+
+<script src="Templates/Orange/js/app.js@7"></script>
+
+    <script src="Templates/Orange/js/wow.min.js"></script>
+
+    <link rel="stylesheet" href="Templates/Orange/css/animate.css" />
+
+    <script src="Templates/Orange/Main/js/script.js@41"></script>
+    <link rel="stylesheet" href="Templates/Orange/Main/css/style.css@41.css" />
+    <link rel="stylesheet" href="Templates/Orange/Main/css/style-responsive.css@41.css" />
+
+</head>
+<body>
+
+<div class="navbar" id="scrolltop">
+    <div class="container">
+        <div class="navbar-wrapper">
+            <div class="nav-left">
+                <a href="index.html#" rel="nofollow" class="nav-mobile"><i class="pic pic-mobile"></i></a>
+                <a href="index.html" class="nav-brand logo">WimeCube</a>
+            </div>
+
+            <div class="nav-center">
+                <ul class="navbar-menu">
+                    <li class="nav-li">
+                        <a class="nav-link " href="index.html@page-rules%252F.html"><i class="pic pic-rules"></i> Правила</a>
+                    </li>
+
+                    <li class="nav-li">
+                        <a class="nav-link " href="index.html@page-start%252F.html"><i class="pic pic-start"></i> Как начать играть?</a>
+                    </li>
+
+                    <li class="nav-li">
+                        <a class="nav-link" rel="nofollow" target="_blank" href="https://vk.com/wimecube"><i class="pic pic-vk"></i> <span class="sub-hidden">Наш ВК</span></a>
+                    </li>
+
+                    <li class="nav-li">
+                        <a class="nav-link" rel="nofollow" target="_blank" href="https://t.me/TheSilentServer"><i class="pic pic-tg"></i> <span class="sub-hidden">Наш ТГ</span></a>
+                    </li>
+
+                                    </ul>
+            </div>
+
+            <div class="nav-right">
+                <ul class="navbar-menu">
+                    <li class="nav-li">
+                                                    <a href="index.html#" rel="nofollow" data-modal="auth" class="nav-link nav-link-lk "><i class="pic pic-login"></i> Личный кабинет</a>
+                                            </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <form class="modal" data-id="auth" id="auth-modal" data-tabindex>
+        <div class="wrapper">
+            <div class="modal-content">
+
+                <div class="modal-header">Вход</div>
+
+                <div class="modal-body">
+
+                    <div class="input-block" id="auth-input-login">
+                        <input type="text" id="auth-login" name="login" tabindex="1" required placeholder="Введите никнейм">
+                        <div class="input-error"></div>
+                    </div>
+
+                    <div class="input-block" id="auth-input-password">
+                        <input type="password" id="auth-password" name="password" tabindex="2" required placeholder="Введите пароль">
+                        <div class="input-error"></div>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn" tabindex="3">Войти</button>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <form class="modal" data-id="2fauth" id="2fauth-modal">
+        <div class="wrapper">
+            <div class="modal-content">
+
+                <div class="modal-header">Введите код авторизации</div>
+
+                <div class="modal-body">
+
+                    <input type="hidden" name="key" value="">
+
+                    <div class="input-block" id="2fauth-input-login">
+                        <input type="text" id="2fauth-login" name="confirm" maxlength="6" placeholder="Введите код подтверждения">
+                        <div class="input-error"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </form>
+
+<noscript>
+    <div class="p-20 text-center">Для корректной работы сайта необходимо включить Javascript</div>
+</noscript>
+
+<div class="main">
+
+    <div class="header">
+    <div class="container">
+        <div class="wrapper">
+            <div class="block-left">
+                <h1>НАЧНИ ГРИФЕРИТЬ <br>С WimeCube УЖЕ СЕЙЧАС!</h1>
+
+                <p class="subinfo"><span>УНИКАЛЬНЫЙ ГРИФ</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span>ВЫЖИВАНИЕ БЕЗ ПРАВИЛ</span></p>
+
+                            </div>
+
+            <div class="block-right">
+                <h1>Онлайн</h1>
+
+                <div class="online-block">
+                    <i class="pic pic-users"></i> <span><span id="online"><i class="fas fa-infinity"></i></span> игроков</span>
+                </div>
+
+                <div class="ip">
+                    <span>f1.rustix.me:27720</span>
+                    <button class="copy-clipboard" data-tooltip="Скопировать IP в буфер обмена" data-clipboard-text="f1.rustix.me:27720"><i class="far fa-copy"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div class="donate">
+    <div class="container">
+        <div class="tabs">
+            <ul class="tab-links">
+                                    <li>
+                        <button data-id="#category-tab-1" class="tab-link active">Привилегии</button>
+                    </li>
+                                    <li>
+                        <button data-id="#category-tab-2" class="tab-link ">Кейсы</button>
+                    </li>
+                                    <li>
+                        <button data-id="#category-tab-3" class="tab-link ">ЭндерРубли</button>
+                    </li>
+                                    <li>
+                        <button data-id="#category-tab-4" class="tab-link ">Спавнеры</button>
+                    </li>
+                                    <li>
+                        <button data-id="#category-tab-5" class="tab-link ">Услуги</button>
+                    </li>
+                            </ul>
+
+            <div class="tab-list">
+                                    <div class="tab-id active" id="category-tab-1">
+                        
+                        <div class="items">
+                            <div class="item-list">
+                                                                    <div data-modal="donate" class="item-id" data-id="1">
+                                        <div class="title">Альфа</div>
+                                        <div class="image" style="background-image:url(uploads/images/f2360dfa58ad365821cd6989165c4449.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">9 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">1</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">VIP</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор випа - /kit vip  (1раз в 12часов)<br>
+    Посмотреть что находится в ките /kits<br>
+    Посмотреть тпс сервера - /ntps<br>
+    Виртуальный верстак /craft<br>
+    Одеть блок на голову /hat<br>
+    Использование смайлов ☺, книга - /smiley<br>
+    Устанавливать время себе /ptime <@day/@night><br>
+    (Обязательно поставить @)<br>
+    <br>
+    * Возможность приватить до 3 регионов.<br>
+    * Можно приватить до 60.000 блоков<br>
+    * У вас 6 слотов на /ah<br>
+    * Выставлять на продажу 2 дома<br>
+    * Доступно 2 точки дома /sethome [наз]<br></div>
+                                            <div class="data-price">7</div>
+                                            <div class="data-image">/uploads/images/f2360dfa58ad365821cd6989165c4449.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="2">
+                                        <div class="title">PREMIUM</div>
+                                        <div class="image" style="background-image:url(uploads/images/03d558cd09c20009a74da676eaa07764.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">18 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">2</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">PREMIUM</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор премиума - /kit prem  (1раз в 12часов)<br>
+    Посмотреть что находится в ките /kits<br>
+    Подсветить границы региона /glowrg <наз><br>
+    Открыть ендерсундук /enderchest<br>
+    Узнать ID предмета /itemdb<br></div>
+                                            <div class="data-price">18</div>
+                                            <div class="data-image">/uploads/images/03d558cd09c20009a74da676eaa07764.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="13">
+                                        <div class="title">MASTER</div>
+                                        <div class="image" style="background-image:url(uploads/images/d54e8527b3fbefd7b694b14ea30b04ad.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">40 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">13</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">MASTER</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор мастера - /kit master  (1раз в 16часов)<br>
+    Посмотреть что находится в ките /kits<br>
+    Смотреть деньги игрока /balance <ник><br>
+    <br>
+    ПОСМОТРЕТЬ чужой инвентарь /invsee <ник><br>
+    1-4строчки основной инвентарь. Что находиться в 5 строчке: 1 по 4 слот - вся броня; 5 слот - что лежит в левой руке; 6 слот - пусто; 7 слот - находится ли игрок в пвп-режиме; 8 слот - какие эффекты действуют на игрока; 9 слот - сколько лвл опыта имеет игрок<br>
+    <br>
+    * Возможность приватить до 3 регионов.<br>
+    * Можно приватить до 200.000 блоков<br>
+    * У вас 8 слотов на /ah<br>
+    * Выставлять на продажу 3 дома<br>
+    * Доступно 3 точки дома /sethome [наз]<br></div>
+                                            <div class="data-price">40</div>
+                                            <div class="data-image">/uploads/images/d54e8527b3fbefd7b694b14ea30b04ad.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="40">
+                                        <div class="title">HERO</div>
+                                        <div class="image" style="background-image:url(uploads/images/579daca559f3a18dad4f495afd9eaedc.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">90 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">40</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">HERO</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор героя - /kit hero (1раз в 1день)<br>
+    Посмотреть что находится в ките /kits<br>
+    Создавать клан - /clan create название<br>
+    *стоимость создание клана 280.000$<br>
+    Посмотреть список сервера - /list<br>
+<br>
+    Узнать информацию об игроке /seen ник<br>
+    (когда он был онлайн, статус мута/бана; есть ли у него команда mute; есть ли у него черный ник)<br></div>
+                                            <div class="data-price">90</div>
+                                            <div class="data-image">/uploads/images/579daca559f3a18dad4f495afd9eaedc.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="15">
+                                        <div class="title">LEGENDA</div>
+                                        <div class="image" style="background-image:url(uploads/images/c4dbb1f0009fe2ec11a064083442cad0.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">170 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">15</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">LEGENDA</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор легенды - /kit legenda  (1раз в 36часов)<br>
+    Посмотреть что находится в ките /kits<br>
+    Кинуть репорт на читера - /giveblack<br>
+    Чинить вещи /repair  - 1 раз в 18 мин<br>
+    Оставлять послание на табличке после смерти!<br>
+    <br>
+    * Возможность приватить до 4 регионов.<br>
+    * Можно приватить до 400.000 блоков<br>
+    * У вас 10 слотов на /ah<br>
+    * Выставлять на продажу 4 дома<br>
+    * Доступно 4 точки дома /sethome [наз]<br></div>
+                                            <div class="data-price">170</div>
+                                            <div class="data-image">/uploads/images/c4dbb1f0009fe2ec11a064083442cad0.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="14">
+                                        <div class="title">TITAN</div>
+                                        <div class="image" style="background-image:url(uploads/images/be6437c2216b535af4fd7053806bf8bb.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">470 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">14</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">TITAN</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор титана - /kit titan (1раз в 2дня)<br>
+    Посмотреть что находится в ките /kits<br>
+    Изменять погоду на сервере /day и /night<br>
+    Чинить вещи /repair  - 1 раз в 14 мин<br>
+    Покакать (/eff) - /kaka<br>
+    Пописать (/eff) - /pipi<br>
+    Офф чат игроку (до 4 часов) - /mute ник время причина<br>
+    Список игроков, которых Вы замутили -/nm<br>
+    Получить 2кейса с валютой /takecase<br>
+    *дается 1 раз за вайп<br>
+<br>
+    Менять текст в книгах на цветной (через &)<br>
+    Делать наз клана жирным и курсивным стилем<br>
+<br>
+    Смотреть до 200 блоков /near 200<br>
+    *Высота показывается при наводке на игрока<br>
+    *Серого цвета - это ваши соклановцы<br>
+    *Темно-серого цвета - игроки из союзных кланы<br></div>
+                                            <div class="data-price">470</div>
+                                            <div class="data-image">/uploads/images/be6437c2216b535af4fd7053806bf8bb.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="17">
+                                        <div class="title">MINISTR</div>
+                                        <div class="image" style="background-image:url(uploads/images/b8c0e8da7c25be3ea308509a44a986fd.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1050 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">17</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">MINISTR</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор министра - /kit minis (1раз в 2дня)<br>
+    Посмотреть что находится в ките /kits<br>
+    Вы сможете мутить нарушителя до 6 часов!<br>
+    Размутить игрока /unmute <ник> <причина><br>
+    Чинить вещи /repair  - 1 раз в 10 мин<br>
+    Смотреть до 300 блоков /near 300<br>
+    Выпавший донат из кейса идет в /grant
+    Дарить донат - /grant (/help grant)<br>
+    Продавать донат на ah - /grantah<br>
+    <i>Все выпавшие привилегии из кейса, идут в grant</i><br>
+    <br>
+    Вставлять картинки в рамки /photo<br>
+    <i>Лимиты: максимум 10 картинок и 10 рамок</i><br>
+    <br>
+    * Возможность приватить до 4 регионов.<br>
+    * Можно приватить до 2.000.000 блоков<br>
+    * У вас 10 слотов на /ah<br>
+    * Выставлять на продажу 6 домов<br>
+    * Доступно 8 точки дома /sethome [наз]<br>
+    * Участвовать в ивенте - /votememe<br>
+    * Делать название клана цветными символами!<br></div>
+                                            <div class="data-price">1050</div>
+                                            <div class="data-image">/uploads/images/b8c0e8da7c25be3ea308509a44a986fd.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="39">
+                                        <div class="title">ROLEX</div>
+                                        <div class="image" style="background-image:url(uploads/images/b3d98485f91c1404f5cf50e92ab9734a.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1200 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">39</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">ROLEX</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор ролекса - /kit rolex (1раз в 1.5дня)<br>
+    Посмотреть что находится в ките /kits<br>
+    Изменить префикс в табе /nprefix <префикс><br>
+    Сбросить префикс в табе /nprefix clear<br>
+    Изменить приветствие в чате /setwmsg<br>
+    Смотреть до 400 блоков /near 400<br>
+    Делать объявление на сервере /nbc<br>
+    Особый стиль оформления над головой<br>
+    при написании какого-либо текста<br>
+<br>
+    Вставлять картинки в рамки /photo<br>
+    <i>Лимиты: максимум 30 картинок и 200 рамок</i><br>
+    <br>
+    *Отключить отправку тп - /chat<br>
+    *Отключить запросы тп - /ignoretp <ник>
+    *Возможность приватить до 4 регионов<br>
+    *Можно приватить до 2.500.000 блоков<br>
+    *Доступно 10 точек дома /sethome [наз]<br>
+    *В чате пишется что вы зашли на сервер!<br>
+    *У вас 20 слотов на /ah<br></div>
+                                            <div class="data-price">1200</div>
+                                            <div class="data-image">/uploads/images/b3d98485f91c1404f5cf50e92ab9734a.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="22">
+                                        <div class="title">DIVINE</div>
+                                        <div class="image" style="background-image:url(uploads/images/c15609b41149712e478c443be9aa8c69.gif);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1500 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">22</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">DIVINE</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор дивайна - /kit divine (1раз в 1.5дня)<br>
+    Посмотреть что находится в ките /kits<br>
+    Полностью вся карта сервера- /map<br>
+    Создавать варпы (2 шт.) - /setwarp<br>
+    Удалить существующие варпы - /delwarp<br>
+    Подчеркнутый префикс /nprefixn<br>
+    Вставлять картинки в рамки /photo<br>
+    <i>Лимиты: максимум 60 картинок и 300 рамок</i><br>
+<br>
+    *При муте любого игрока, ваш мут не смогут снять (искл. - купленный unmute) мут снимется если игрок отыграл на сервере*<br>
+<br>
+    Ставить PLUS в регион /plus <наз_рег><br>
+    [Все подробности про это - /help plus]<br>
+    <br>
+    * Выше шанс на появление руды при поломке камня<br>
+    * Возможность зайти на заполненный сервер.<br>
+    * Возможность приватить до 4 регионов.<br>
+    * Можно приватить до 4.000.000 блоков<br>
+    * Доступно 15 точек дома /sethome [наз]<br>
+    * Ставить в мирах (ад и енд) по 2 сетхома<br></div>
+                                            <div class="data-price">1500</div>
+                                            <div class="data-image">/uploads/images/fire.gif</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="47">
+                                        <div class="title">POVELITEL</div>
+                                        <div class="image" style="background-image:url(uploads/images/fire.gif);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">2000 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">47</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">GLOBAL</div>
+                                            <div class="data-type">permgroup</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Набор глобала - /kit povelitel<br>
+Посмотреть что находится в ките /kits<br>
+Позвать на помощь хелпера - /h<br>
+<i>(вызывать только по тех. вопросам или рядом читер)</i><br>
+Перенос ресурсов - /perenos (два раза за вайп)<br>
+Пустить друга без очереди - /fastjoin <ник><br>
+<i>(5 раз в день, пускать можно даже на заполненный сервер)</i><br>
+Выделять регион для привата через //expand<br>
+Делать префиксы с пробелом - /nprefix<br>
+Команда /takecase дополнительно дает 2 кейса с вещами<br>
+<br>
+<b>*</b> <i>После проверки на читы, в течении трех дней,
+вас нельзя будет повторно проверить, но это не значит
+что можно читерить, это для экономии вашего времени
+P.S. если читерить - получите чн без проверки</i><br>
+<br>
+* Еще выше шанс на руду при поломке камня<br>
+* Можно использовать /ah, /swap и /farmer везде<br>
+* Возможность приватить до 5 регионов.<br>
+* Можно приватить до 6.000.000 блоков<br>
+* Лимит установки сундуков/печек 20 блоков<br>
+* Лимит установки лотов на /ah 25 предметов<br>
+* Присоединение к клану добавляет 30 очков</div>
+                                            <div class="data-price">2000</div>
+                                            <div class="data-image"></div>
+                                        </div>
+                                    </div>
+                                
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="tab-id " id="category-tab-2">
+                        
+                        <div class="items">
+                            <div class="item-list">
+                                                                    <div data-modal="donate" class="item-id" data-id="9">
+                                        <div class="title">с валютой</div>
+                                        <div class="image" style="background-image:url(uploads/images/c5ce2cd2f31c9d2ce08e4dadd778a5df.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">15 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">9</div>
+                                            <div class="data-amounted">1</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">с валютой</div>
+                                            <div class="data-type">cases</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"><b> При покупке от 10 ключей - скидка 12%</b></div>
+                                            <div class="data-description">Что выпадает:<br>
+1$ - 2%; 10.000$ - 26%; 20.000$ - 25%; 30.000$ - 24%; 100.000$ - 15%; 250.000$ - 6.5%; 1.500.00$ -1.5%<br>
+<br>
+После покупки кейса пишите /warp case, для проверки количества ключей - /case keys<br>
+*После вайпа сервера, кейсы которые остались и игровые деньги - удаляются. Так что используйте их сразу как получаете.<br></div>
+                                            <div class="data-price">15</div>
+                                            <div class="data-image">/uploads/images/c5ce2cd2f31c9d2ce08e4dadd778a5df.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="44">
+                                        <div class="title">с плевками /фапом</div>
+                                        <div class="image" style="background-image:url(uploads/images/ba50324e2d5a61129b13f090717c5cfd.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">25 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">44</div>
+                                            <div class="data-amounted">1</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">с плевками /фапом</div>
+                                            <div class="data-type">cases</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"><b> При покупке от 10 ключей - скидка 12%</b>
+* Выбитый эффект остается НАВСЕГДА (после вайпа остается)<br></div>
+                                            <div class="data-description">Тыкните по ендер-сундуку чтобы посмотреть что выпадет на сервере<br>
+<br>
+После покупки кейса пишите /warp case, для проверки количества ключей - /case keys<br>
+* Эффекты распространяются на команды /spit и /fap<br></div>
+                                            <div class="data-price">25</div>
+                                            <div class="data-image">/uploads/images/ba50324e2d5a61129b13f090717c5cfd.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="10">
+                                        <div class="title">с привилегиями</div>
+                                        <div class="image" style="background-image:url(uploads/images/0c709f053202177c301659062de09716.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">39 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">10</div>
+                                            <div class="data-amounted">1</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">с привилегиями</div>
+                                            <div class="data-type">cases</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"><b> При покупке от 10 ключей - скидка 12%</b></div>
+                                            <div class="data-description">Что выпадает:<br>
+VIP 22%; PREM 22%; MASTER 16%; HERO 21%; LEGENDA 10%; TITAN 5%; MINIST 3%; ROLEX 1%; Divine - не выпадает, только покупка через сайт<br>
+<br>
+После покупки кейса пишите /warp case, для проверки количества ключей - /case keys<br>
+* Из кейса останется только лучшая привилегия<br></div>
+                                            <div class="data-price">39</div>
+                                            <div class="data-image">/uploads/images/0c709f053202177c301659062de09716.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="16">
+                                        <div class="title">с вещами</div>
+                                        <div class="image" style="background-image:url(uploads/images/256238d6c476e00877cddc1963465839.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">45 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">16</div>
+                                            <div class="data-amounted">1</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">с вещами</div>
+                                            <div class="data-type">cases</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"><b>При покупке от 10 ключей - скидка 12%</b></div>
+                                            <div class="data-description">Что выпадает:<br>
+8 тотемов - 20%<br>
+Набор Еда - 18%<br>
+Набор бафовара - 15%<br>
+Набор бомбастера - 1%<br>
+Набор камней - 3%<br>
+Кит дивайна (урезанный) - 17%<br>
+Прочее - 10%<br>
+Набор лучника - 12%<br>
+TOPKA+ - 4%<br>
+<br>
+После покупки кейса пишите /warp case, для проверки количества ключей - /case keys<br></div>
+                                            <div class="data-price">45</div>
+                                            <div class="data-image">/uploads/images/256238d6c476e00877cddc1963465839.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="41">
+                                        <div class="title">со спавнерами</div>
+                                        <div class="image" style="background-image:url(uploads/images/d4eac2ecc55cd4f986c78473c90881fb.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">299 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">41</div>
+                                            <div class="data-amounted">1</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">со спавнерами</div>
+                                            <div class="data-type">cases</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"><b>При покупке от 10 ключей - скидка 12%</b></div>
+                                            <div class="data-description">Что выпадает:<br>
+Ослов 8%; Ведьм 10.5%; Коров 11%; Зимогоров 14%; Поборников 11%; Магмакубов 11%; Кроликов 10%; Слаймов 9%; Жителей 7%; Гастов 2.5%; Шалкеров 2.5%; Визеров 2%; Вызывателей 1.5%<br>
+<br>
+После покупки кейса пишите /warp case, для проверки количества ключей - /case keys<br></div>
+                                            <div class="data-price">299</div>
+                                            <div class="data-image">/uploads/images/d4eac2ecc55cd4f986c78473c90881fb.png</div>
+                                        </div>
+                                    </div>
+                                
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="tab-id " id="category-tab-3">
+                                                    <div class="category-info">
+                                На рубли вы можете купить подписку NG+ и все что связано с /enderpay
+                            </div>
+                        
+                        <div class="items">
+                            <div class="item-list">
+                                                                    <div data-modal="donate" class="item-id" data-id="12">
+                                        <div class="title">20 ЭндерРублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/26c25c97b3ab9a2a237825e1e4436816.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">20 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">12</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">20 ЭндерРублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">ЭндерРубли остаются после вайпа<br></div>
+                                            <div class="data-price">20</div>
+                                            <div class="data-image">/uploads/images/26c25c97b3ab9a2a237825e1e4436816.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="24">
+                                        <div class="title">50 Эндеррублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/d6b86d18805571e3a31e8f5862d222d5.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">50 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">24</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">50 Эндеррублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">ЭндерРубли остаются после вайпа<br></div>
+                                            <div class="data-price">50</div>
+                                            <div class="data-image">/uploads/images/d6b86d18805571e3a31e8f5862d222d5.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="25">
+                                        <div class="title">100 ЭндерРублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/168e6f33b67684299312de8219894580.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">100 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">25</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">100 ЭндерРублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">ЭндерРубли остаются после вайпа<br></div>
+                                            <div class="data-price">100</div>
+                                            <div class="data-image">/uploads/images/168e6f33b67684299312de8219894580.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="26">
+                                        <div class="title">199 эндеррублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/6871faf70613365596d241b420f82180.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">199 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">26</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">199 эндеррублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Нужное количество эндер-рублей чтобы купить подписку NG+<br>
+ЭндерРубли остаются после вайпа<br>
+<br></div>
+                                            <div class="data-price">199</div>
+                                            <div class="data-image">/uploads/images/6871faf70613365596d241b420f82180.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="27">
+                                        <div class="title">560 ЭндерРублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/0681e3601538bbbaded76e6cc1de23cd.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">500 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">27</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">560 ЭндерРублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Если вы купите 500 ЭндерРублей, то бонусом будет +60<br>
+ЭндерРубли остаются после вайпа<br></div>
+                                            <div class="data-price">500</div>
+                                            <div class="data-image">/uploads/images/0681e3601538bbbaded76e6cc1de23cd.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="28">
+                                        <div class="title">1170 эндеррублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/a4d85c7993287789dadacfac4e2a2c38.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1000 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">28</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">1170 эндеррублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Если вы купите 1000 ЭндерРублей, то бонусом будет +170<br>
+ЭндерРубли остаются после вайпа!<br></div>
+                                            <div class="data-price">1000</div>
+                                            <div class="data-image">/uploads/images/a4d85c7993287789dadacfac4e2a2c38.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="45">
+                                        <div class="title">2350 эндеррублей</div>
+                                        <div class="image" style="background-image:url(uploads/images/9b68ec204e74dac875ecb485a72d5fe4.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">2000 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">45</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">2350 эндеррублей</div>
+                                            <div class="data-type">money</div>
+                                            <div class="data-forever">1</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Если вы купите 2000 ЭндерРублей, то бонусом будет +350<br>
+ЭндерРубли остаются после вайпа<br></div>
+                                            <div class="data-price">2000</div>
+                                            <div class="data-image">/uploads/images/9b68ec204e74dac875ecb485a72d5fe4.png</div>
+                                        </div>
+                                    </div>
+                                
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="tab-id " id="category-tab-4">
+                                                    <div class="category-info">
+                                #Мы не несем отвественности за потерю спавнера при вашей вине!<br>
+*Можно ставить только 1 спавнер в 1 чанк.<br>
+*Мобы со спавнеров не получают урон от магмы и кактуса<br>
+*Деньги за убийство моба с купленного спавнера вы не получаете, только дроп!<br>
+> Покупка спавнера - это неплохое инвестирование, так как можно продавать игрокам дроп, который выпал с мобов на /ah, или серверу /swap<br>
+> Если у спавнера в радиусе ~20 блоках нет владельца, то для игроков мобы спавнятся в очень ограниченном количестве<br>
+<b>Если вы купили спавнер ровно за 20 дней до вайпа на сайте сервера, то вам в следующем вайпе автоматически его дадут снова и вы сможете его поставить на любом сервере в любом месте.</b>
+                            </div>
+                        
+                        <div class="items">
+                            <div class="item-list">
+                                                                    <div data-modal="donate" class="item-id" data-id="46">
+                                        <div class="title">Oтцим сроерa</div>
+                                        <div class="image" style="background-image:url(uploads/images/d192e43c086c3db059ffbd16693e3580.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">30 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">46</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Пауков</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с паука:<br>
+Нить (1-3)<br>
+Паучий глаз (шанс выпадения 95%)<br>
+Паутина (шанс выпадения 10%)<br>
+Лимит спавна в день: 500 пауков</div>
+                                            <div class="data-price">30</div>
+                                            <div class="data-image">/uploads/images/d192e43c086c3db059ffbd16693e3580.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="18">
+                                        <div class="title">Sroer53d</div>
+                                        <div class="image" style="background-image:url(uploads/images/donkey.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">60 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">18</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Ослов</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с sroer53d:<br>
+Золотая морковь на проклятие утраты (2-4)<br>
+Лимит спавна в день: 100 ослов<br>
+<i>*Спавнятся ослы только на блоке травы.</i><br>
+<i>*Если ослы не спавнятся, сделайте так чтобы на них попал солнечный свет.</i><br></div>
+                                            <div class="data-price">60</div>
+                                            <div class="data-image">/uploads/images/donkey.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="32">
+                                        <div class="title">Мама сроера</div>
+                                        <div class="image" style="background-image:url(uploads/images/witch.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">15 РУБ\ЧАС</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">32</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Ведьм</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с Ведьмы:<br>
+Палка (0-6)<br>
+Порох (0-6)<br>
+Сахар (0-6)<br>
+Паучий глаз (0-6)<br>
+Светокаменная пыль (0-6)<br>
+Красная пыль (0-6)<br>
+Колба (0-6)<br>
+Лимит спавна в день: 350 ведьм<br>
+<br>
+<i>*Зелья выпадают, если ведьма держит его в руках:</i><br>
+<i>(зелье лечения, огнестойкости, ускорения и подводного дыхания)</i><br></div>
+                                            <div class="data-price">150</div>
+                                            <div class="data-image">/uploads/images/witch.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="42">
+                                        <div class="title">Магмакубов</div>
+                                        <div class="image" style="background-image:url(uploads/images/7271429e6f1d8fab66d0d6301634a259.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">250 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">42</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Магмакубов</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description"><br>
+Дроп с магмакуб:<br>
+будет выходить от 40-160 лавового крема из 25 магмакубов<br>
+*он нужен для зелья огнестойкости и крафта магма блока<br>
+Лимит спавна в день: 25 магмакубов<br></div>
+                                            <div class="data-price">250</div>
+                                            <div class="data-image">/uploads/images/7271429e6f1d8fab66d0d6301634a259.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="34">
+                                        <div class="title">Кроликов</div>
+                                        <div class="image" style="background-image:url(uploads/images/krolik.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">270 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">34</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Кроликов</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с Кролика:<br>
+Кроличья шкурка (0-1)<br>
+*шкурку можно потом скрафтить в кожу<br>
+Сырая крольчатина (0–1)<br>
+Кроличья лапка (шанс выпадение 50%) <i>используется для зелья прыгучести, помогает с пвп и ливнуть с пвп-арены и продажа на /swap и тд.</i><br>
+Лимит спавна в день: 100 кроликов<br>
+<br>
+<i>*Спавнятся кролики только на блоке травы.</i><br>
+<i>*Если кролики не спавнятся, сделайте так чтобы на них попал солнечный свет.</i><br></div>
+                                            <div class="data-price">270</div>
+                                            <div class="data-image">/uploads/images/krolik.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="21">
+                                        <div class="title">Коров</div>
+                                        <div class="image" style="background-image:url(uploads/images/0731966880d9f7bdc87bd2a0726a7722.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">280 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">21</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Коров</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description"><br>
+Дроп с коровы:<br>
+кожа 1шт (шанс выпадение 90%)<br>
+*кожа нужна для рамок под картинки и книжки<br>
+сырая говядина (1-3)<br>
+Лимит спавна в день: 120 коров<br>
+<br>
+<i>*Их так же можно размножать, используя сено</i><br>
+<i>*Спавнятся коровы только на блоке травы.</i><br>
+<i>*Если коровы не спавнятся, сделайте так чтобы на них попал солнечный свет.</i><br></div>
+                                            <div class="data-price">280</div>
+                                            <div class="data-image">/uploads/images/0731966880d9f7bdc87bd2a0726a7722.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="35">
+                                        <div class="title">Зимогоров</div>
+                                        <div class="image" style="background-image:url(uploads/images/zimgor.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">280 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">35</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Зимогоров</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">*ДЛЯ СПАВНА ЗИМОГОРА НУЖНО ЧТОБЫ ОТ СПАВНЕРА ВО ВЕСЬ РАДИУС В 1 БЛОК, НЕ БЫЛО НИКАКИХ БЛОКОВ<br>
+<br>
+Дроп с Зимогора:<br>
+Кость (0–2)<br>
+Стрела обычная (0–2)<br>
+Выпадение стрелы:<br>
+1. Стрелы слабости 60 сек ( Шанс 100%)  от 1-2 шт<br>
+2. Стрела моментального урона (II) (шанс 42%)<br>
+Лимит спавна в день: 300 зимогоров<br></div>
+                                            <div class="data-price">280</div>
+                                            <div class="data-image">/uploads/images/zimgor.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="31">
+                                        <div class="title">Жителей</div>
+                                        <div class="image" style="background-image:url(uploads/images/villager.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">300 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">31</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Жителей</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Покупая спавнер жителей, вы сможете продавать их и зарабатывать на этом через /vilshop, предлагая игрокам хорошие обмены за достойные цены. Вкратце вы можете заработать на продаже и найти нужного жителя который будет приносить ценные ресурсы (книга на защиту 4, острота 5 и тд)<br>
+Лимит спавна в день: 200 жителей<br>
+<br>
+<i>*ВАЖНО ЗНАТЬ: Заспавненный житель не переименованный через бирку - может удалиться</i><br>
+<i>*Выставлять на продажу можно только 5 раз в день (/vilsell)</i><br></div>
+                                            <div class="data-price">300</div>
+                                            <div class="data-image">/uploads/images/villager.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="33">
+                                        <div class="title">Поборников</div>
+                                        <div class="image" style="background-image:url(uploads/images/pobor.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">330 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">33</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Поборников</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с Поборника:<br>
+Изумруд (1-4) [обмениваться с жителями, продажа на /swap и тд.]<br>
+Железный меч с чарами (редко)<br>
+Лимит спавна в день: 170 поборников<br></div>
+                                            <div class="data-price">330</div>
+                                            <div class="data-image">/uploads/images/pobor.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="36">
+                                        <div class="title">Слаймов</div>
+                                        <div class="image" style="background-image:url(uploads/images/slime.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">400 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">36</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Слаймов</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп со Слайма:<br>
+Будет выходить от 100-200 слизи из 27 слаймов<br>
+Лимит спавна в день: 27 слаймов<br>
+<i>*Слизь нужна для батута, зелек, продавать на /swap и тд.</i><br></div>
+                                            <div class="data-price">400</div>
+                                            <div class="data-image">/uploads/images/slime.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="37">
+                                        <div class="title">Гастов</div>
+                                        <div class="image" style="background-image:url(uploads/images/ghast.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">900 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">37</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Гастов</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">*Возле спавнера гаста обязательно должно быть много место, для их спавна!<br>
+<br>
+Дроп с Гаста:<br>
+порох (2-5)<br>
+Слеза гаста (0-1) *Делать ендер-кристалы и зелья регенерации<br>
+<i>Добыть слезу гасту можно только через спавнер гастов</i><br>
+Лимит спавна в день: 200 гастов<br></div>
+                                            <div class="data-price">900</div>
+                                            <div class="data-image">/uploads/images/ghast.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="30">
+                                        <div class="title">Шалкеров</div>
+                                        <div class="image" style="background-image:url(uploads/images/shulker.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1000 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">30</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Шалкеров</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Дроп с шалкера:<br>
+Панцирь шалкера (0-1)<br>
+Лимит спавна в день: 33 шалкеров<br></div>
+                                            <div class="data-price">1000</div>
+                                            <div class="data-image">/uploads/images/shulker.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="43">
+                                        <div class="title">Визеров</div>
+                                        <div class="image" style="background-image:url(uploads/images/45f3774ade12e0995f22579ac2b7047d.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">1500 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">43</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Визеров</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description"><br>
+Дроп с визеров:<br>
+Звезда нижнего мира 1шт (шанс выпадение 65%)<br>
+*она нужна для крафта маяка<br>
+Лимит спавна в день: 5 визеров<br>
+<br>
+<i>**Условия для спавна визера:<br>
+*Вплотную к спавнеру не должно быть блоков в радиусе 4 блоков<br>
+*Под спавнером в радиусе должен стоять песок душ<br>
+*Должна быть ночь на сервере и вокруг темно<br>
+*Свободная высота около 10 блоков</i><br></div>
+                                            <div class="data-price">1500</div>
+                                            <div class="data-image">/uploads/images/45f3774ade12e0995f22579ac2b7047d.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="38">
+                                        <div class="title">Вызывателей</div>
+                                        <div class="image" style="background-image:url(uploads/images/invoker.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">2600 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">38</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Вызывателей</div>
+                                            <div class="data-type">spawner</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Этот моб имеет большой запас хп и лучше не драться с ними, а сделать умную фармилку связанную с водой (загуглите как это сделать). ЭТОТ МОБ УМИРАЕТ ТОЛЬКО ОТ УРОНА ИГРОКА!!<br>
+<br>
+Дроп с вызывателя:<br>
+изумруд (0-1) [Обмениваться с жителями]<br>
+Тотем (щанс на выпадение 40%)<br>
+Лимит спавна в день: 300 вызывателей<br>
+<i>*тотемы можно продавать на swap</i><br></div>
+                                            <div class="data-price">2600</div>
+                                            <div class="data-image">/uploads/images/invoker.png</div>
+                                        </div>
+                                    </div>
+                                
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="tab-id " id="category-tab-5">
+                        
+                        <div class="items">
+                            <div class="item-list">
+                                                                    <div data-modal="donate" class="item-id" data-id="23">
+                                        <div class="title">Размут в чате</div>
+                                        <div class="image" style="background-image:url(uploads/images/f5178d6eaaa77cf81ce9f530ff10f30e.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">20 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">23</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Размут в чате</div>
+                                            <div class="data-type">unbans</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">После покупки данной услуги заходите на любой из серверов, на котором снимется мут</div>
+                                            <div class="data-price">20</div>
+                                            <div class="data-image">/uploads/images/f5178d6eaaa77cf81ce9f530ff10f30e.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="20">
+                                        <div class="title">Снятие черного ника</div>
+                                        <div class="image" style="background-image:url(uploads/images/69c80699ea8802f5580c88be48f8db38.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">79 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">20</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Снятие черного ника</div>
+                                            <div class="data-type">unblack</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">Черный ник снимается на всех серверах<br></div>
+                                            <div class="data-price">79</div>
+                                            <div class="data-image">/uploads/images/69c80699ea8802f5580c88be48f8db38.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="19">
+                                        <div class="title">Возврат команды /mute</div>
+                                        <div class="image" style="background-image:url(uploads/images/c789db0257b78b668b1e5e1ec6e8ecda.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">199 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">19</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Возврат команды /mute</div>
+                                            <div class="data-type">returncmd</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description">После покупки данной услуги заходите на любой сервер и у вас вернется команда /mute и /unmute на всех серверах<br></div>
+                                            <div class="data-price">199</div>
+                                            <div class="data-image">/uploads/images/c789db0257b78b668b1e5e1ec6e8ecda.png</div>
+                                        </div>
+                                    </div>
+                                                                    <div data-modal="donate" class="item-id" data-id="48">
+                                        <div class="title">Разбан</div>
+                                        <div class="image" style="background-image:url(uploads/images/36d28d525033a5176e7b50a9df4ed92c.png);"></div>
+
+                                        <div class="price ">
+                                            <div class="current-price">199 РУБ.</div>
+                                                                                    </div>
+
+                                        
+                                        <div class="data">
+                                            <div class="data-id">48</div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-min">1</div>
+                                            <div class="data-title">Разбан</div>
+                                            <div class="data-type">unbans</div>
+                                            <div class="data-forever">0</div>
+                                            <div class="data-discount">0</div>
+                                            <div class="data-text">Данный разбан разбанивает только временные баны.</div>
+                                            <div class="data-description">После покупки вы получаете разбан от временного бана на всех серверах.</div>
+                                            <div class="data-price">199</div>
+                                            <div class="data-image">/uploads/images/36d28d525033a5176e7b50a9df4ed92c.png</div>
+                                        </div>
+                                    </div>
+                                
+                                                                    <div data-modal="restore" class="item-id">
+                                        <div class="title">Восстановление аккаунта</div>
+
+                                        <div class="image" style="background-image:url(uploads/template/img/camera-logo.png);"></div>
+
+                                        <div class="price"><span>200</span> РУБ.</div>
+
+                                        <div class="data">
+                                            <div class="data-id"></div>
+                                            <div class="data-amounted">0</div>
+                                            <div class="data-title"></div>
+                                            <div class="data-type"></div>
+                                            <div class="data-forever"></div>
+                                            <div class="data-discount"></div>
+                                            <div class="data-text"></div>
+                                            <div class="data-description"></div>
+                                            <div class="data-price">200</div>
+                                            <div class="data-image">/uploads/template/img/camera-logo.png</div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mainslide donate">
+    <div class="container">
+
+        
+            </div>
+</div>
+
+    <form method="post" action="https://nexusgrief.ru/?payments/create/" class="modal" data-id="donate">
+    <div class="wrapper">
+        <div class="modal-content">
+            <a href="index.html#" rel="nofollow" data-modal-close>&times;</a>
+
+            <div class="modal-header"></div>
+
+            <div class="modal-body">
+
+                <div class="image"></div>
+                <div class="description"></div>
+
+                <div class="input-block" id="input-login">
+                    <input type="text" id="donate-login" name="login" value="" required placeholder="Введите никнейм">
+                    <div class="input-error" data-message-type="login"></div>
+                </div>
+
+                <div class="input-block" id="input-coupon">
+                    <input type="text" id="donate-coupon" name="coupon" placeholder="Купон (если есть)">
+                    <div class="input-error" data-message-type="coupon"></div>
+                </div>
+
+                
+                <input type="hidden" name="id" value="0">
+                <input type="hidden" name="method" value="untipay">
+
+                <div class="input-block" style="display:none;" id="input-amount">
+                    <div class="input-prepend input-append">
+                        <input type="text" maxlength="10" value="1" min="1" id="donate-amount" name="amount" placeholder="Введите количество">
+                        <div class="prepend"><a href="index.html#" rel="nofollow" class="minus">-</a></div>
+                        <div class="append"><a href="index.html#" rel="nofollow" class="plus">+</a></div>
+                    </div>
+                    <div class="input-error" data-message-type="amount"></div>
+                </div>
+
+                <div class="input-block" style="display:none;" id="input-email">
+                    <input type="email" id="donate-email" name="email" placeholder="Введите E-Mail" required>
+                    <div class="input-error" data-message-type="email"></div>
+                </div>
+
+                <div class="text-gray-600" id="input-receipt">
+                    <label class="lh-16">
+                        <label class="checkbox-style mr-4"><input type="checkbox" name="receipt" id="receipt" value="1"><span class="checkbox-style-checked"></span></label>
+                        Я хочу получить чек на E-Mail адрес
+                    </label>
+                    <div class="input-error" data-message-type="receipt"></div>
+                </div>
+
+                <div id="gift-block" style="display:none;">
+                    <div class="input-block">
+                        <input type="text" id="gift-login" name="gift_login" maxlength="32" value="" placeholder="От кого">
+                        <div class="input-error" data-message-type="gift_login"></div>
+                    </div>
+
+                    <div class="input-block">
+                        <textarea name="gift_comment" id="gift-comment" rows="2" maxlength="200" placeholder="Введите комментарий (например: с поздравлением Дня Рождения, с Новым годом, с 23 февраля, 8 марта и тд)"></textarea>
+                        <div class="input-error" data-message-type="gift_comment"></div>
+                    </div>
+                </div>
+
+                <div class="text-gray-600" id="input-gift">
+                    <label class="lh-16">
+                        <label class="checkbox-style mr-4"><input type="checkbox" name="gift" id="gift" value="1"><span class="checkbox-style-checked"></span></label>
+                        Упаковать в подарок <i class="fas fa-gift"></i>
+                    </label>
+                    <div class="input-error" data-message-type="gift"></div>
+                </div>
+
+                <div class="alertblock mb-32 alertblock-before alertblock-after bg-indigo-100">
+                    <div class="before"><i class="fas fa-info-circle"></i></div>
+                    <div class="after"><a href="index.html#" rel="nofollow" class="alertblock-close">×</a></div>
+                    <div class="text"></div>
+                </div>
+
+                
+                <div class="input-alert" data-message-type="info"></div>
+            </div>
+
+            <div class="modal-footer" id="donate-modal-footer">
+
+
+                    <div class="input-block input-block-range input-append" id="input-surcharge" style="display: none;">
+                        <input type="range" id="frombalance" name="balance" min="0" step="0.01" value="0" data-max="" max="" disabled>
+                        <div class="append">
+                            <input type="number" name="balance" id="frombalance2" step="1" value="0" min="0" max="" disabled>
+                        </div>
+
+                        <div class="input-error" data-message-type="frombalance"></div>
+                    </div>
+
+                <div class="block-middle">
+                    <div class="block-left">
+                        <button type="submit" class="btn"><i class="fas fa-coins"></i> <span>Купить</span></button>
+                    </div>
+
+                    <div class="block-right">
+                        <div id="price-block">
+                            <div class="value">0</div>
+                            <div class="pure_value">0</div>
+                            <div class="input-alert" data-message-type="price"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+<form method="post" action="https://nexusgrief.ru/?payments/create/" class="modal" data-id="restore">
+    <div class="wrapper">
+        <div class="modal-content">
+            <a href="index.html#" rel="nofollow" data-modal-close>&times;</a>
+
+            <div class="modal-header">Восстановление аккаунта</div>
+
+            <div class="modal-body">
+                <div class="description">Если вы приобрели "Восстановление аккаунта", то мы гарантируем, что Вам вернут аккаунт. Заявки проверяются до недели.<br>
+					<br>
+					Аккаунт не подлежит восстановлению, если:<br>
+					&nbsp;&nbsp;&nbsp;1. Игрок принимает участие в группах по несанкционированной продаже.<br>
+					&nbsp;&nbsp;&nbsp;2. Аккаунт был передан третьим лицам.<br>
+					<small class="d-block pt-8">*Если вы оплачиваете восстановление аккаунта с кошелька, с которого Вы покупали привилегию, то шансы на восстановление сильно увеличиваются.<br>
+					*Если восстановление прошло успешно, то мы напишем вам в вк новый пароль и привяжем указанный вк к аккаунту.<br>
+					#Отправьте любое сообщение в группу <a href="https://vk.com/nexusgrief" target="_blank">vk.com/nexusgrief</a>, чтобы мы смогли привязать ваш аккаунт, это важно!</small></div>
+
+                <div class="form-wrapper">
+                    <div class="block-left">
+                        <div class="input-block">
+                            <input type="text" id="restore-social" name="social" required placeholder="Ссылку на вк (обязательно вк!)">
+                            <div class="input-error"></div>
+                        </div>
+
+                        <div class="input-block">
+                            <input type="text" id="restore-login" name="login" value="" required placeholder="Введите никнейм">
+                            <div class="input-error"></div>
+                        </div>
+                    </div>
+
+                    <div class="block-right">
+
+                        <div class="input-block">
+                            <input type="text" id="restore-date" name="date" required placeholder="Введите дату и время покупки привилегии">
+                            <div class="input-error"></div>
+                        </div>
+
+                        <div class="input-block">
+                            <input type="text" id="restore-number" name="number" required placeholder="Введите номер заказа (информация в чеке)">
+                            <div class="input-error"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="input-block">
+                    <textarea name="text" id="restore-text" rows="6" placeholder="Введите комментарий для администрации" required></textarea>
+                    <div class="input-error"></div>
+                </div>
+
+                <input type="hidden" name="attachment1">
+                <input type="hidden" name="attachment2">
+                <input type="hidden" name="attachment3">
+
+                <div class="attachments">
+                    <div class="block-left">
+                        <label class="input-block-file" data-type="attachment1">
+                            <input type="file" accept=".png, .jpg, .jpeg, .gif">
+                            <span class="btn"><i class="fa fa-upload"></i> Прикрепить скриншот</span>
+                        </label>
+                    </div>
+
+                    <div class="block-center">
+                        <label class="input-block-file" style="display:none;" data-type="attachment2">
+                            <input type="file" accept=".png, .jpg, .jpeg, .gif">
+                            <span class="btn"><i class="fa fa-upload"></i> Прикрепить скриншот</span>
+                        </label>
+                    </div>
+
+                    <div class="block-right">
+                        <label class="input-block-file" style="display:none;" data-type="attachment3">
+                            <input type="file" accept=".png, .jpg, .jpeg, .gif">
+                            <span class="btn"><i class="fa fa-upload"></i> Прикрепить скриншот</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="warn">Если на момент рассмотрения заявки у вас будут закрыты личные сообщения или по каким-либо вашим причинам с вами не удалось связаться, то заявка отклоняется</div>
+
+                <div class="input-block" style="display:none;">
+                    <input type="email" name="email" id="restore-email" placeholder="Введите E-Mail" required>
+                    <div class="input-error"></div>
+                </div>
+
+                <div class="text-gray-600">
+                    <label class="lh-16">
+                        <label class="checkbox-style mr-4"><input type="checkbox" name="receipt" id="restore-receipt" value="1"><span class="checkbox-style-checked"></span></label>
+                        Я хочу получить чек на E-Mail адрес
+                    </label>
+                </div>
+
+                <input type="hidden" name="id" value="-1">
+                <input type="hidden" name="method" value="untipay">
+            </div>
+
+            <div class="modal-footer" id="donate-modal-footer-restore">
+
+                
+                <div class="block-middle">
+                    <div class="block-left">
+                        <button type="submit" class="btn"><i class="fas fa-coins"></i> <span>Купить</span></button>
+                    </div>
+
+                    <div class="block-right">
+                        <div id="restore-price-block"><span class="value">200</span> РУБ.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+<form class="modal" data-id="method" id="methodform">
+    <div class="wrapper">
+        <div class="modal-content">
+
+            <div class="modal-header">Выберите способ оплаты</div>
+
+            <div class="modal-body">
+
+                <ul class="methods">
+                                        <li>
+                        <button class="btn block w-100" type="button" data-type="unitpay-qiwi" data-confirm="true" data-commission="4" title="Qiwi">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="btn block w-100" type="button" data-type="unitpay-card" data-commission="2" title="Карты">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="btn block w-100" type="button" data-type="unitpay-yandexpay" data-commission="2" title="Yandex Pay">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="btn block w-100" type="button" data-type="unitpay-sbp" data-commission="0" title="Система быстрых платежей">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="btn block w-100" type="button" data-type="anypay-crypto" data-commission="0" title="Криптовалюты">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                            <span class="subtext">Криптовалюта</span>
+                        </button>
+                    </li>
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-applepay" title="Apple Pay"></button></li>
+					<li><button class="btn block w-100" type="button" data-type="unitpay-googlepay" title="Google Pay"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-samsungpay" title="Samsung Pay"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-paypal" title="PayPal"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-yandex" title="ЮMoney"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-mts" title="МТС"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-mf" title="Мегафон"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-beeline" title="Билайн"></button></li>-->
+					<!--<li><button class="btn block w-100" type="button" data-type="unitpay-tele2" title="ТЕЛЕ2"></button></li>-->
+                </ul>
+
+                <ul class="methods">
+                    <li>
+                        <button class="btn block w-100" type="button" data-type="unitpay-cards" data-commission="4" title="Иностранные карты">
+                            <span class="commission" data-tooltip="С учетом комиссии">-</span>
+                            <span class="subtext">Не РФ</span>
+                            <span class="icon" data-tooltip="Принимаются платежи следующих стран:
+Украина, Казахстан, Беларусь, Армения, Азербайджан, Эстония, Грузия, Киргизия, Таджикистан, Литва, Латвия, Молдова, Туркмения, Узбекистан.
+
+Австрия, Бельгия, Болгария, Швейцария, Чехия, Германия, Испания, Финляндия, Греция, Хорватия, Венгрия, Ирландия, Италия, Люксембург, Черногория, Нидерланды, Норвегия, Польша, Португалия, Сербия, Швеция, Словения, Словакия, Андорра, Дания, Исландия, Лихтенштейн, Мальта, Монако, Румыния.">?</span>
+                        </button>
+                    </li>
+                </ul>
+
+                <input type="hidden" name="type" value="donate">
+
+            </div>
+        </div>
+    </div>
+</form>
+
+<form class="modal" data-id="commission" id="commission">
+    <div class="wrapper">
+        <div class="modal-content">
+
+            <div class="modal-header">Внимание!</div>
+
+            <div class="modal-body">
+
+                <div class="warn">Внимание! При оплате через "<span class="method"></span>" будет взиматься комиссия <span class="amount">0</span>%</div>
+
+                <div class="sub-warn pt-12">При оплате через карты, киви кошелек(и прочие системы) комиссия не взимается</div>
+
+                <div class="price pt-40">Итоговая цена: <b class="resultprice"></b> Р.</div>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="index.html#" rel="nofollow" class="btn bg-orange commission-submit">Оплатить</a>
+                <button type="button" class="btn btn-transparent commission-cancel">Вернуться</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+<form class="modal" data-id="surcharge" id="surcharge">
+    <div class="wrapper">
+        <div class="modal-content">
+
+            <div class="modal-header">Предупреждение!</div>
+
+            <div class="modal-body">
+
+                При оплате покупки с помощью баланса сайта, частично или полностью,
+                средства списывается сразу после перехода на страницу оплаты.
+                По этому, если вы далее отмените покупку, средства на баланс сайта вернуть не удастся.
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="index.html#" rel="nofollow" class="btn bg-orange surcharge-submit">Подтвердить</a>
+                <button type="button" class="btn btn-transparent surcharge-cancel">Отмена</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+<form class="modal" data-id="confirm" id="confirm">
+    <div class="wrapper">
+        <div class="modal-content">
+
+            <div class="modal-header">Подтвердите метод оплаты</div>
+
+            <div class="modal-body">
+
+                <div class="parts">
+                    <div class="block-left">
+                        <button type="button" id="confirm-choice" data-type="unitpay-qiwi">
+                            <span class="price">-</span>
+                        </button>
+                    </div>
+
+                    <div class="block-right">
+                        <a href="index.html#" rel="nofollow" id="alter-choice">
+                            <span class="price">-</span>
+                        </a>
+
+                        <a rel="nofollow" href="https://vk.com/@wimecube-qiwipay" target="_blank" class="text">Как купить с карты Qiwi</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</form>
+
+    
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <div class="block-left">
+            <a href="index.html" class="logo">WimeCube</a>
+        </div>
+
+        <div class="block-center-right">
+            <ul class="social-links">
+                <li><a href="index.html@page-terms.html"><i class="pic pic-terms"></i>  Пользовательское соглашение</a></li>
+                <li><a href="index.html@page-privacy.html"><i class="pic pic-privacy"></i> Политика конфиденциальности</a></li>
+            </ul>
+        </div>
+
+        <div class="block-right">
+                    </div>
+    </div>
+
+
+    <div class="container">
+        <div class="block-left">
+            <span class="disable-select">©2026 WimeCube все права защищены. WimeCube и @chako_xd не связан<br> с MojangAB, все средства идут на развитие проекта.</span>
+        </div>
+
+        <div class="block-center-left">
+            <span class="disable-select"></span>
+        </div>
+
+
+        <div class="block-right">
+            <span class="disable-select">ИП Багмет Иван Андреевич<br>ИНН 500915566765<br>ОГРНИП 321508100076238</span>
+        </div>
+
+        <div class="block-right">
+                                    <a href="https://qexy.org" target="_blank" data-tooltip="Qexy - Разработка сайта" class="dev dev-qexy">Qexy.org</a><br>
+
+
+            <div class="cards"></div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(73398571, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/73398571" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
